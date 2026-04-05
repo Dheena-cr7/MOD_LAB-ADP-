@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>IPL Player Registration</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+body{
+    background-image: url("https://m.gettywallpapers.com/wp-content/uploads/2020/09/Chennai-Super-Kings-Wallpaper.jpg");
+    object-fit: cover;
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+
+.container{
+    width: 700px;
+    margin: 40px auto;
+    background: rgb(237, 232, 232);
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0px 0px 10px gray;
+}
+
+.header{
+    background: linear-gradient(to right,#1206fc,#0aa7ea);
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 25px;
+    font-weight: bold;
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+}
+
+.form-group{
+    margin-top: 15px;
+}
+
+
+label{
+    font-weight: bold;
+}
+
+select,textarea{
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    justify-content: space-between;
+}
+.inp{
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    justify-content: space-between;
+}
+
+.row{
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+}
+
+.row .form-group{
+    flex: 1;
+}
+
+button{
+    margin-top: 15px;
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 150px;   
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover{
+    background: #218838;
+}
+.cimg{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.xx{
+    object-fit: cover;
+    border-radius: 5%;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+    <img src="https://sportscafe.in/img/es3/articles/ipl-logo-and-trophy.scorimg.webp" alt="img" width="230px" class="xx">
+IPL Player Registration
+<img src="https://images.firstpost.com/uploads/2024/02/MS-Dhoni-CSK-IPL-2023-PTI-1200-2024-02-9c8c7d515e57c707fd33cef140b5d687.jpg?im=FitAndFill=(1200,675)" alt="icon" class="cimg" >
+</div>
+
+<form>
+<br><br>
+<div class="row">
+<div class="form-group">
+<label>Full Name</label>
+<input class="inp" type="text" placeholder="Eg: FullName"><br>
+</div>
+
+<div class="form-group">
+<label>Age</label>
+<input class="inp" type="number" placeholder="18 - 45"><br>
+</div>
+
+<div class="form-group">
+<label>Date of Birth</label>
+<input class="inp" type="date"><br>
+</div>
+</div>
+
+<div class="row">
+<div class="form-group">
+<label>Email</label>
+<input class="inp" type="email" >
+</div>
+
+<div class="form-group">
+<label>Contact Number</label>
+<input class="inp" type="tel" placeholder="97906xxxxx">
+</div>
+</div>
+
+<div class="row">
+<div class="form-group">
+<label>City</label>
+<input class="inp" type="text">
+</div>
+
+<div class="form-group">
+<label>Preferred IPL Team</label>
+<select>
+<option>Select Team</option>
+<option>CSK</option>
+<option>MI</option>
+<option>RCB</option>
+<option>KKR</option>
+<option>DC</option>
+</select>
+</div>
+</div>
+
+<div class="row">
+<div class="form-group">
+<label>Player Role</label>
+<select>
+<option>Select</option>
+<option>Batsman</option>
+<option>Bowler</option>
+<option>All Rounder</option>
+<option>Wicket Keeper</option>
+</select>
+</div>
+
+<div class="form-group">
+<label>Batting Style</label><br>
+<input type="radio" name="bat" value="right"> Right-handed <br>
+<input type="radio" name="bat" value="left"> Left-handed
+</div>
+
+<div class="form-group">
+<label>Bowling Style</label><br>
+<div class="radio">
+<input type="radio" name="bowl" value="right">Right Arm <br>
+<input type="radio" name="bowl" value="left"> Left Arm
+</div>
+</div>
+</div>
+
+<div class="form-group">
+<label>Player Bio</label>
+<textarea rows="4" placeholder="About your cricket experience"></textarea>
+</div>
+
+<center>
+<button type="submit">Register Player</button>
+</center>
+
+</form>
+
+</div>
+
+</body>
+</html>
